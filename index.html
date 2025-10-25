@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <title>Checkout page</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+   <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Navbar</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Features</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Pricing</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div style="margin-top: 20px;">
+    <button style="height: 36px;width: 36px;border-radius: 100px;background-color: #FFFFFF;"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12.5014 11.0014H11.7114L11.4314 10.7314C12.0564 10.0054 12.5131 9.15021 12.769 8.22705C13.0248 7.30389 13.0735 6.33559 12.9114 5.39144C12.4414 2.61144 10.1214 0.39144 7.32144 0.0514397C6.33706 -0.0730946 5.33723 0.0292113 4.39846 0.350529C3.4597 0.671846 2.60688 1.20366 1.90527 1.90527C1.20366 2.60688 0.671846 3.4597 0.350529 4.39846C0.0292113 5.33723 -0.0730946 6.33706 0.0514397 7.32144C0.39144 10.1214 2.61144 12.4414 5.39144 12.9114C6.33559 13.0735 7.30389 13.0248 8.22705 12.769C9.15021 12.5131 10.0054 12.0564 10.7314 11.4314L11.0014 11.7114V12.5014L15.2514 16.7514C15.6614 17.1614 16.3314 17.1614 16.7414 16.7514C17.1514 16.3414 17.1514 15.6714 16.7414 15.2614L12.5014 11.0014ZM6.50144 11.0014C4.01144 11.0014 2.00144 8.99144 2.00144 6.50144C2.00144 4.01144 4.01144 2.00144 6.50144 2.00144C8.99144 2.00144 11.0014 4.01144 11.0014 6.50144C11.0014 8.99144 8.99144 11.0014 6.50144 11.0014Z" fill="#1D1213"/>
+</svg>
+</button>
+</div>
+   <div class="containerflex">
+    <div>
+        <h3 style="color: #9A949433;">Shopping Cart <a href=""><img src="./asset/arrow-right.svg" alt=""></a></h3>
+    </div>
+    <div>
+        <h3>Checkout Details <a href=""><img src="./asset/Vector (4).svg" alt=""></a></h3>
+    </div>
+    <div>
+        <h3 style="color: #9A949433;">Order Complete <a href=""><img src="./asset/arrow-right.svg" alt=""></a></h3>
+    </div>
+   </div>
+
+   <div>
+    <p style="font-size: 27.89px;font-weight: 600;text-align: center;">Checkout Details</p>
+   </div>
+   <div class="roundedContiner"> 
+    <div class="roundcircle">1</div>
+    <div class="line"></div>
+    <div class="roundcircle1">2</div>
+   </div>
+
+   <div>
+    <p style="font-size: 24px;font-weight: 600;text-align: center;padding-top: 40.05px;">Shipping Details</p>
+   </div>
+
+<!-- 
+        <span style="color: #9A949433;">Shopping Cart</span> <span><svg width="10" height="10" viewBox="0 0 21 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0.925238 0.929408C0.631941 1.2221 0.399251 1.56977 0.240486 1.95251C0.0817218 2.33524 0 2.74553 0 3.15989C0 3.57425 0.0817218 3.98454 0.240486 4.36728C0.399251 4.75002 0.631941 5.09768 0.925238 5.39038L13.2008 17.666L0.925238 29.9415C0.333676 30.5331 0.00133966 31.3354 0.00133966 32.172C0.00133966 33.0086 0.333676 33.811 0.925238 34.4025C1.5168 34.9941 2.31913 35.3264 3.15572 35.3264C3.99232 35.3264 4.79465 34.9941 5.38621 34.4025L19.9081 19.8806C20.2014 19.5879 20.4341 19.2403 20.5928 18.8575C20.7516 18.4748 20.8333 18.0645 20.8333 17.6501C20.8333 17.2358 20.7516 16.8255 20.5928 16.4428C20.4341 16.06 20.2014 15.7124 19.9081 15.4197L5.38621 0.897769C4.18396 -0.304479 2.15912 -0.304478 0.925238 0.929408Z" fill="#9A9494" fill-opacity="0.2"/>
+</svg>
+<span style="color: #1D1213;">Checkout Details <span><svg width="10" height="10" viewBox="0 0 21 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0.925238 0.929408C0.631941 1.2221 0.399251 1.56977 0.240486 1.95251C0.0817218 2.33524 0 2.74553 0 3.15989C0 3.57425 0.0817218 3.98454 0.240486 4.36728C0.399251 4.75002 0.631941 5.09768 0.925238 5.39038L13.2008 17.666L0.925238 29.9415C0.333676 30.5331 0.00133966 31.3354 0.00133966 32.172C0.00133966 33.0086 0.333676 33.811 0.925238 34.4025C1.5168 34.9941 2.31913 35.3264 3.15572 35.3264C3.99232 35.3264 4.79465 34.9941 5.38621 34.4025L19.9081 19.8806C20.2014 19.5879 20.4341 19.2403 20.5928 18.8575C20.7516 18.4748 20.8333 18.0645 20.8333 17.6501C20.8333 17.2358 20.7516 16.8255 20.5928 16.4428C20.4341 16.06 20.2014 15.7124 19.9081 15.4197L5.38621 0.897769C4.18396 -0.304479 2.15912 -0.304478 0.925238 0.929408Z" fill="#1D1213" fill-opacity="0.2"/>
+</svg>
+</span> <span style="color: #9A949433;">Order Complete</span></span></span> -->
+ <!-- <div style="display: flex; justify-content: center; padding: 10px;">
+    <div>
+        <button style="width: 20px; border-radius: 25px; background-color: white; border-color: red;">1</button> ---- 
+    </div>    
+       <div>
+           <button style="width: 20px; border-radius: 25px; opacity: 0.2;">2</button> 
+       </div>
+    </div> -->
+    <!-- <h4 style="justify-self: center;">Shipping details</h4> -->
+<!--     
+   <form class="container">
+    <div style="padding-bottom: 15px;">
+        <h5>Full Name</h5>
+        <input style="width: 300px; padding: 4px 2px 10px; border-radius: 10px;" type="text" placeholder="Ada Williams">
+    </div>
+    <div style="padding-bottom: 15px;">
+        <h5>Country/Region*</h5>
+        <select style="width: 300px; padding: 4px 2px 10px; border-radius: 10px;" name="" id=""><option value="">Nigeria</option></select>
+    </div>
+    <div style="padding-bottom: 15px;">
+        <h5>Address*</h5>
+        <input style="width: 300px; padding: 8px; opacity: 0.4; border-radius: 10px;" type="text" placeholder="House Number And Street Name">
+    </div>
+    <div style="padding-bottom: 15px;">
+        <h5>State*</h5>
+        <select style="width: 300px; padding: 8px; border-radius: 10px;" name="" id=""><option value="">Select A State</option></select>
+    </div>
+    <div style="padding-bottom: 15px;">
+        <h5>City</h5>
+        <input style="width: 300px; padding: 8px; border-radius: 10px;" type="text" placeholder="Select A City">
+    </div>
+    <div style="padding-bottom: 15px;">
+        <h5>Phone</h5>
+        <input style="width: 300px; padding: 8px; border-radius: 10px;" type="text" placeholder="0811234567890">
+    </div>
+    <div style="padding-bottom: 15px;">
+        <h5>Email Address</h5>
+        <input style="width: 300px; padding: 8px; border-radius: 10px;" type="email" placeholder="ada17@gmail.com">
+    </div>
+    <div>
+        <a href=""><button style="width: 120px; background-color: #f3687f; border-radius: 12px; margin-bottom: 20px; border: none; padding: 4px;">Next</button></a>
+    </div>
+   </form>
+    <section style="background-color: #f3687f; padding: 30px;">
+    <img style="padding-left: 650px; padding-bottom: 40px;" src="./asset/Frame 35181.svg" alt="">
+</section> -->
+    
+    <!-- <footer>
+         <div>
+            <h3>Library</h3> <br>
+            <h5>Games</h5>
+            <h5>Languages</h5>
+            <h5>Authors</h5>
+         </div>
+
+         <div>
+            <h3>Company</h3>
+            <h5>About us</h5>
+            <h5>Help</h5>
+            <h5>Become A Partner</h5>
+         </div>
+
+         <div style="padding: 40px;">
+            <h3 style="padding-left: 20px;">Get the app</h3>
+            <div style="display: flex; gap: 20px;">
+                <div><img src="./asset/google-play 1.svg" alt=""></div>
+                <div><img src="./asset/google-play 1.svg" alt=""></div>
+            </div>
+         </div>
+    </footer>
+        
+        <footer class="container5">
+            <div style="display: flex;">
+                <div><h5>Contact us:</h5></div>
+                <div style="padding-left: 2px;"><img src="./asset/Frame 519.svg" width="80px" alt=""></div>
+            </div>
+            <div><h5>Terms and privacy</h5></div>
+            <div><h5>Delivery & Returns</h5></div>
+        </footer> -->
+  
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</html>

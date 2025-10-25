@@ -1,0 +1,119 @@
+*{
+    box-sizing: border-box;
+    margin: ;
+    padding: 0px;
+}
+nav{
+    display: flex;
+    padding: 40px;
+    gap: 100px;   
+}
+nav div a{
+    text-decoration: none;
+    color: black;
+}
+.icon-size{
+    width: 20.83px;
+    height: 35.33px;
+}
+.container{
+ justify-items: center;
+}
+footer{
+ background-color: black;
+ color: white;
+ display: flex;
+ justify-content: center;
+ text-align: center;
+ gap: 80px;
+ padding: 30px;
+}
+footer h3{
+    font-weight: 200;
+}
+footer h5{
+    font-weight: 100;
+}
+ .container5{
+    border: solid white 2px;
+    border-left: none;
+    border-right: none;
+    gap: 150px;
+ }
+ .containerflex{
+    display: flex;
+    justify-content: space-between;
+    gap: 4px;
+
+ }
+
+ @media (max-width:480px) {
+    .containerflex{
+        display: none;
+    }
+    .roundedContiner{
+        margin: auto;
+        align-items: center;
+        display: flex;
+        justify-content:center;
+    }
+    .line{
+        border: solid red 2px;
+        height: 2px;
+        width: 100px;
+    }
+    .roundcircle{
+        border: solid red 2px;
+        height: 50px;
+        width: 50px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 100px;
+    }
+    .roundcircle1{
+        border: solid #9A949433 2px;
+        height: 50px;
+        width: 50px;
+        color: #1D1213;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 100px;
+    }
+ }
+ @media (max-width:768px) {
+    .containerflex{
+        display: none;
+    }
+    .roundedContiner{
+        margin: auto;
+        align-items: center;
+        display: flex;
+        justify-content:center;
+    }
+    .line{
+        border: solid red 2px;
+        height: 2px;
+        width: 100px;
+    }
+    .roundcircle{
+        border: solid red 2px;
+        height: 50px;
+        width: 50px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 100px;
+    }
+    .roundcircle1{
+        border: solid #9A949433 2px;
+        height: 50px;
+        width: 50px;
+        color: #1D1213;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 100px;
+    }
+ }
